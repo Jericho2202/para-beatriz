@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#190d22">
+<title>Para Beatriz, Meu Bem ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:wght@500;600&display=swap');
+
+:root{--pink:#ff9fc9;--soft:#ffd9e9;--purple:#c6a5ed}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;color:#fff0f6;font-family:'DM Sans',sans-serif;
+ background:radial-gradient(ellipse at 50% 0%,#48244f,#24132f 48%,#120a19);
+ overflow-x:hidden
+}
+body:before{
+ content:"";position:fixed;inset:0;pointer-events:none;opacity:.35;
+ background-image:radial-gradient(#fff 1px,transparent 1px);
+ background-size:48px 48px
+}
+section{padding:75px 22px;position:relative}
+.wrap{max-width:760px;margin:auto}
+.center{text-align:center}
+.script{font-family:'Great Vibes',cursive;color:var(--pink);font-weight:400}
+h1,h2{font-family:'Playfair Display',serif;font-weight:500}
+h1{font-size:clamp(2.5rem,9vw,4.5rem);line-height:1.1;margin:14px 0}
+h2{font-size:clamp(1.8rem,6vw,2.5rem);margin:0 0 18px}
+p{line-height:1.85;color:#f4dce9}
+.hero{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center}
+.hero-inner{max-width:650px;position:relative;z-index:1}
+.eyebrow,.section-label{
+ letter-spacing:3px;text-transform:uppercase;font-size:.72rem;color:#e9b9d5
+}
+.hero .script{font-size:2rem}
+.hero p{max-width:480px;margin:20px auto 30px}
+button,.button{
+ border:0;border-radius:40px;padding:15px 25px;
+ background:linear-gradient(100deg,#ff9fc9,#d9a9ed);
+ color:#32152f;font-weight:700;font-size:.95rem;
+ display:inline-block;cursor:pointer;text-decoration:none;
+ box-shadow:0 8px 28px #ff9fc933;transition:transform .2s
+}
+button:active{transform:scale(.96)}
+.lily{font-size:2.5rem;display:block;margin:18px}
+.card{
+ background:linear-gradient(145deg,#ffffff12,#ffffff07);
+ border:1px solid #ffc6e52b;border-radius:24px;padding:27px;
+ box-shadow:0 18px 50px #00000025
+}
+.story{display:grid;gap:16px;margin-top:28px}
+.story-card{
+ padding:22px;border-left:2px solid var(--pink);
+ background:#ffffff09;border-radius:0 16px 16px 0
+}
+.story-card strong{color:#ffc3df}
+.little-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px;margin-top:25px}
+.little{
+ padding:22px 15px;border-radius:20px;background:#ffffff0c;
+ border:1px solid #ffffff14;text-align:center
+}
+.little span{font-size:1.8rem;display:block;margin-bottom:10px}
+.little p{font-size:.88rem;margin:0}
+.flower-cat{font-size:3rem;letter-spacing:12px;margin:22px 0}
+.letter{
+ background:#fff5f8;color:#5b334a;border-radius:22px;
+ padding:30px 25px;text-align:left;box-shadow:0 20px 55px #0004
+}
+.letter p{color:#68465a;line-height:1.95;font-size:.97rem}
+.letter .script{font-size:2rem;color:#c65d91}
+.music-card{
+ background:linear-gradient(145deg,#49294f,#26172f);
+ border:1px solid #ffb7dc55;border-radius:25px;padding:25px;
+ margin-top:25px;box-shadow:0 18px 50px #0004
+}
+.music-card iframe{width:100%;height:152px;border:0;border-radius:12px}
+.music-title{font-family:'Playfair Display',serif;font-size:1.2rem}
+.small{font-size:.82rem;color:#d6b9cb}
+.final{padding-bottom:110px}
+footer{text-align:center;padding:25px;color:#cbaabd;font-size:.8rem}
+.heart{position:fixed;bottom:-30px;z-index:9;pointer-events:none;animation:float 3.5s ease-out forwards}
+@keyframes float{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+.fade{animation:appear 1.2s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:480px){
+ section{padding:65px 18px}
+ .card{padding:22px}
+ .letter{padding:25px 20px}
+ .little{padding:18px 10px}
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+ <div class="hero-inner fade">
+  <div class="eyebrow">Um pequeno presente para alguém especial</div>
+  <span class="lily">🌷 ✨ 🌷</span>
+  <div class="script">Para você,</div>
+  <h1>Beatriz,<br>meu Bem ❤️</h1>
+  <p>Às vezes, as coisas mais bonitas começam de um jeito que a gente nunca imaginaria...</p>
+  <button onclick="goTo('historia')">Tenho uma surpresa para você 💗</button>
+  <p class="small">Feito com carinho, especialmente para você.</p>
+ </div>
+</section>
+
+<section id="historia">
+ <div class="wrap center">
+  <div class="section-label">Nossa pequena história</div>
+  <h2>Uma coincidência chamada você</h2>
+  <p>Quem diria que uma partida de Overwatch, em pleno dia de Natal, poderia me trazer alguém tão especial?</p>
+  <div class="story">
+   <div class="story-card">
+    <strong>25 de dezembro 🎄</strong>
+    <p>Um dia que já era especial se tornou ainda mais bonito. Foi quando nossos caminhos se cruzaram em meio a um jogo.</p>
+   </div>
+   <div class="story-card">
+    <strong>Uma surpresa inesperada 🎮</strong>
+    <p>Eu nem imaginava que aquela partida me faria conhecer alguém que, pouco a pouco, se tornaria tão importante para mim.</p>
+   </div>
+   <div class="story-card">
+    <strong>E agora... ❤️</strong>
+    <p>Hoje, conversar com você, ouvir sua voz e compartilhar momentos, mesmo de longe, são coisas que deixam meus dias mais felizes.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap center">
+  <div class="section-label">Pequenas coisas, grandes sentimentos</div>
+  <h2>O que faz você ser tão especial</h2>
+  <p>Talvez você nem perceba, mas existem detalhes seus que deixam meus dias muito melhores.</p>
+  <div class="little-grid">
+   <div class="little"><span>📱💕</span><p>Nossas videochamadas, que eu sempre espero com um sorriso.</p></div>
+   <div class="little"><span>🥹</span><p>Ouvir sua voz e ficar admirando esse rostinho lindo.</p></div>
+   <div class="little"><span>🌷</span><p>Seu jeitinho, que faz até um dia comum ficar especial.</p></div>
+   <div class="little"><span>❤️</span><p>Saber que, de alguma forma, também consigo te fazer feliz.</p></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap center">
+  <div class="section-label">Um cantinho que tem a sua cara</div>
+  <h2>Lírios, gatinhos e você 🐈</h2>
+  <div class="flower-cat">🌸 🐈 🌷</div>
+  <div class="card">
+   <p>Eu sei que você gosta de lírios e gatinhos. Então não poderia deixar de colocar um pouquinho dessas coisas que me fazem lembrar de você.</p>
+   <p>Espero que este pequeno universo rosa consiga arrancar pelo menos um sorriso desse rostinho lindo. 💗</p>
+   <div class="flower-cat">🐾 🌷 🐾</div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="center">
+   <div class="section-label">De mim para você</div>
+   <h2>Uma cartinha, meu Bem ❤️</h2>
+  </div>
+  <div class="letter">
+   <div class="script">Para minha Beatriz, meu Bem ❤️</div>
+   <p>Quem diria que uma simples partida de Overwatch, em um dia de Natal, me faria conhecer alguém tão especial?</p>
+   <p>O dia 25 de dezembro se tornou uma data ainda mais bonita para mim, porque foi quando nossos caminhos se cruzaram.</p>
+   <p>Hoje, uma das coisas que mais gosto é poder conversar com você, ouvir sua voz e fazer videochamadas só para admirar esse rostinho tão lindo que me faz sorrir.</p>
+   <p>Você me disse que eu te faço feliz, mas talvez não saiba o quanto você também tem feito isso por mim.</p>
+   <p>Quero que saiba que não desejo estar presente apenas nos dias felizes. Quero estar ao seu lado quando tudo estiver bem e também quando as coisas ficarem difíceis. Quero ser alguém em quem você possa confiar, alguém que te escute, te acolha e te faça sentir segura.</p>
+   <p>Não sei tudo o que o futuro nos reserva, mas sei que quero continuar te conhecendo, cuidando desse carinho que está nascendo e, se a vida permitir, estar ao seu lado por muito, muito tempo.</p>
+   <p>Você foi uma das coincidências mais bonitas que um jogo poderia me proporcionar. E eu espero que a vida nos dê muitos outros momentos para guardar juntos.</p>
+   <p>Obrigado por ter aparecido na minha vida, Beatriz. Você já é alguém muito especial para mim.</p>
+   <p>Com muito carinho,</p>
+   <div class="script">Do seu Chris. ❤️</div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap center">
+  <div class="section-label">Uma música escolhida para você</div>
+  <h2>Nothing Else Matters 🎶</h2>
+  <p>Não queria colocar uma playlist inteira. Queria escolher uma única música, que pudesse representar um pouquinho do carinho que sinto por você.</p>
+  <div class="music-card">
+   <div style="font-size:2.5rem;margin-bottom:12px">🎵 ❤️</div>
+   <div class="music-title">Nothing Else Matters</div>
+   <p>Metallica</p>
+   <iframe
+    src="https://open.spotify.com/embed/track/2CtemffYhT0DJWcT1XW047?utm_source=generator"
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+    loading="lazy">
+   </iframe>
+   <p class="small">Uma música, um sentimento e uma pessoa especial: você. ❤️</p>
+  </div>
+  <div class="card" style="margin-top:18px">
+   <div class="script" style="font-size:2rem">Uma dedicatória para você...</div>
+   <p>Meu Bem, mesmo com a distância, você se tornou alguém muito especial para mim. Essa música é um pedacinho do que sinto por você. ❤️</p>
+  </div>
+ </div>
+</section>
+
+<section class="final center">
+ <div class="wrap">
+  <span class="lily">💗 🐈 🌷</span>
+  <div class="script" style="font-size:2.3rem">E por último...</div>
+  <h2>Um abraço, mesmo de longe.</h2>
+  <p>Se eu pudesse, agora mesmo te daria um abraço bem apertado e ficaria ali, só mais um pouquinho.</p>
+  <p>Até esse dia chegar, fica com todo o meu carinho.</p>
+  <button onclick="hug()">Receber meu abraço ❤️</button>
+  <p id="hugMessage" class="script" style="font-size:2rem;margin-top:24px"></p>
+ </div>
+</section>
+
+<footer>
+ Feito com carinho pelo Chris, para sua Meu Bem. ❤️<br>
+ Uma coincidência que eu espero que dure por muito tempo.
+</footer>
+
+<script>
+function goTo(id){
+ document.getElementById(id).scrollIntoView({behavior:'smooth'});
+}
+function hug(){
+ document.getElementById('hugMessage').textContent=
+ 'Um abraço bem apertado para você, meu Bem! ❤️';
+ const symbols=['💗','💕','❤️','🌷','✨','💖'];
+ for(let i=0;i<24;i++){
+  const el=document.createElement('span');
+  el.className='heart';
+  el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  el.style.left=Math.random()*100+'vw';
+  el.style.fontSize=(18+Math.random()*22)+'px';
+  el.style.animationDuration=(2.5+Math.random()*2)+'s';
+  document.body.appendChild(el);
+  setTimeout(()=>el.remove(),5000);
+ }
+}
+</script>
+</body>
+</html>
